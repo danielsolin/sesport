@@ -7,7 +7,43 @@
 - No code, assets, schema, configuration, or deployment were changed.
 - No tests were run; this run changed application data and the report only.
 
-## Final outcome
+## Follow-up correction — biathlon
+- Verified at: 2026-11-29 08:09 UTC.
+- SVT's guide confirms the Kontiolahti sprint windows: men 13:00–14:20,
+  women 16:15–17:30. Complete IBU start lists confirm six Swedish starters in each.
+- Reused group `8f6da01c-a35c-4b05-b195-f7c200cc506c`, titled
+  `Världscupen i Kontiolahti`.
+- Men, 13:00–14:20: activity `e969f4d6-f3f1-4c40-83e6-63e4728ea0c6`;
+  broadcasts `3a0fcacb-ecf5-3336-b98a-c867f6722c8e`,
+  `45911c4a-5bf0-9338-b4a1-664dc547faa1`,
+  `fd2153ad-fade-0338-aff9-ef61c167a60d`.
+- Women, 16:15–17:30: activity `93a9351d-f62a-4109-84dc-468b42a6d0a4`;
+  broadcasts `4dbe20cb-d2a3-ba33-bc83-7bf3ac0af1c5`,
+  `edbceb19-6c09-5a35-bfb2-d75366b0ce08`,
+  `da0f740a-ecdf-7938-be20-594daa5eb55a`.
+- Both published activities have six competitors, schedule and participation evidence,
+  and verified SVT1 and SVT Play links. The direct SVT Play pages identify the correct
+  men's and women's sprint broadcasts.
+- Evidence: [SVT schedule](https://www.svt.se/sport/skidskytte/varldscupen-i-skidskytte-20262027),
+  [IBU men's start list](https://www.biathlonworld.com/startlist/BT2627SWRLCP01SMSP),
+  and [IBU women's start list](https://www.biathlonworld.com/startlist/BT2627SWRLCP01SWSP).
+- Public cards on `https://sesport.se`: 2026-11-29, 9 → 10; 2026-12-04, 2 → 2;
+  2026-12-05, 2 → 2. The two races share one grouped card.
+- The admin dashboard shows no upcoming activity issues, open todos, or current AI alerts.
+- Six broadcasts were resolved. Current totals are 26 processed and hidden, 56 rejected
+  and hidden, and 78 visible and unresolved. All 160 starting IDs still reconcile.
+- Eight Hochfilzen broadcasts remain visible, unprocessed, and marked
+  `Skidskyttelandslaget`. The four IBU start-list pages had no entries at check time;
+  the latest Swedish selection notice found covers World Cup 1 only.
+- Remaining IDs: `2d894f6c-5ea3-ed35-a40a-3a1ff1a454c3`,
+  `ce2763c5-237c-7933-8c72-e2dcdecd550c`, `cd7d4bfe-970d-403c-ae33-707d6b7eb87e`,
+  `2d04174b-753e-6934-99fc-f0afa2fa6366`,
+  `b8dc894a-6c66-1b30-8c6e-c794d06fc189`,
+  `7a1a9e42-69b2-f338-94d8-d155013d5b0a`,
+  `8b19665f-68e4-743c-b5dc-27133a0a7ab8`,
+  `843faaa6-2ee6-373b-9328-a9bf37387f0b`.
+
+## Initial run outcome
 - 20 broadcasts were linked to activities, processed, and hidden.
 - 56 broadcasts were rejected and hidden, with reasons and evidence below.
 - 84 broadcasts remain visible and unprocessed, with reasons and organization markers.
@@ -214,13 +250,20 @@
   and event context.
 - `ae79c450-ec8a-8d31-9017-8de09b9d4886`
 
-## Unresolved broadcasts — 84
-- These remain visible and unprocessed. Each listed ID has a current organization marker.
+## Unresolved broadcasts after the initial run — 84
+- At the end of the initial run, these were visible and unprocessed. Each had an
+  organization marker.
 
-### Skidskyttelandslaget (14)
+### Skidskyttelandslaget at initial run end (14)
+- Six were resolved in the follow-up correction above; eight remain unresolved.
 - Official IBU pages expose only ten entries; a complete start list could not be checked.
 - [IBU men](https://www.biathlonworld.com/startlist/BT2627SWRLCP01SMSP).
 - [IBU women](https://www.biathlonworld.com/startlist/BT2627SWRLCP01SWSP).
+- IBU's Hochfilzen pages were empty at follow-up:
+  [women's sprint](https://www.biathlonworld.com/startlist/BT2627SWRLCP02SWSP),
+  [men's sprint](https://www.biathlonworld.com/startlist/BT2627SWRLCP02SMSP),
+  [women's pursuit](https://www.biathlonworld.com/startlist/BT2627SWRLCP02SWPU),
+  [men's pursuit](https://www.biathlonworld.com/startlist/BT2627SWRLCP02SMPU).
 - `3a0fcacb-ecf5-3336-b98a-c867f6722c8e`
 - `45911c4a-5bf0-9338-b4a1-664dc547faa1`
 - `fd2153ad-fade-0338-aff9-ef61c167a60d`
