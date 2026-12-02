@@ -2,11 +2,12 @@
 
 ## Run
 - Started: `2026-12-02 05:35:27 UTC`.
-- Completed: `2026-12-02 06:59:08 UTC`.
+- Completed: `2026-12-02 07:23:40 UTC`.
 - Starting snapshot: 245 visible, unprocessed broadcasts from 2–9 December 2026.
 - Final outcomes: 23 processed, 92 rejected, and 130 unresolved.
 - Created 19 activities in five events; created three groups and reused two.
-- Corrected one existing VM Hoppning activity end time and profile evidence URLs.
+- Corrected one existing VM Hoppning activity end time, FEI evidence URLs, and a Valencia
+  marathon title.
 - All 23 processed broadcasts are linked, marked processed, and hidden.
 - All 92 rejected broadcasts are hidden, with no processed timestamp or activity link.
 - All 130 unresolved broadcasts remain visible and unprocessed.
@@ -130,6 +131,12 @@
   was corrected to 16:00, and the saved TV.nu evidence excerpt was corrected.
 - Public 2026-08-23 card count was 20 before and 20 after this time correction. The page now
   shows 14:05–16:00, the SVT2 stream, ages, clubs, inactive markers, and verified FEI profiles.
+
+## Follow-up title correction
+- Activity `898d8219-3687-42c7-80e1-143d3d1f641a` on 2026-12-06 changed from `Maraton` to
+  `Loppet` under group `Maraton i Valencia`.
+- Linked broadcast: `f67a3876-1874-2134-97b9-d42c1d8f06cf`.
+- The public card now reads `Maraton i Valencia: Loppet`; its Dec 6 card count remains 5.
 
 ## Public calendar counts
 Counts are grouped cards on `https://sesport.se/?date=YYYY-MM-DD`.
